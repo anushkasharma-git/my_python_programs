@@ -1,0 +1,21 @@
+dob name
+leap check
+prime check
+space removal
+calc
+given dob, find age
+find min max in array CHECK
+find the sum of array element
+find and remove dupilcates in array
+take n from user, 1. fill matrix with random numbers
+                  2. transpose the matrix
+take n from user and let the user enter numbers in matrix
+
+write a menu driven program 
+ask name
+a- rename
+b- reverse
+c- ask num then char output
+d- number 0f unique chars
+e- string ka validity check-- one number one small and cap letter
+f- camel case __ ask for another string

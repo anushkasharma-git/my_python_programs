@@ -1,0 +1,20 @@
+print("enter coordinates:")
+x1=input()
+y1=input()
+x2=input()
+y2=input()
+x3=input()
+y3=input()
+x1=int(x1)
+x2=int(x2)
+x3=int(x3)
+y1=int(y1)
+y2=int(y2)
+y3=int(y3)
+
+m12=(y2-y1)/(x2-x1)
+m23=(y3-y2)/(x3-x2)
+if(m12==m23):
+    print("straight ln")
+else:
+    print("not a str ln")

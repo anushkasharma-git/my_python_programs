@@ -1,0 +1,3 @@
+calc ():
+for i in range(len):
+if str[i]=='(':
